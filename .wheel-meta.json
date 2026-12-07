@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1137,
+  "structure": "umbrella",
+  "slug": "toowoombaretainingwalls-161",
+  "project": "retaining-wall-builders-toowoomba-myths-7783cca30534921bedaa42e",
+  "parent_t1_ref": "toowoombaretainingwalls-013",
+  "node_role": "buffer",
+  "money_target": "toowoombaretainingwalls.com.au",
+  "primary_kw": "retaining wall builders toowoomba myths",
+  "intended_url": "https://sites-e470-2.web.app/retaining-wall-builders-toowoomba-myths-7783cca30534921bedaa42e/",
+  "tier": "T2",
+  "writeback_nonce": "9f912b4518dd6b61",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/retaining-wall-builders-toowoomba/",
+      "anchor": "the main guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
